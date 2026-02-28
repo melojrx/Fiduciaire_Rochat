@@ -38,30 +38,32 @@
         </slot>
       </div>
 
-      <!-- Stats Grid using GSAP Counter -->
-      <div class="grid grid-cols-2 gap-x-8 gap-y-16">
-        <StatCounter 
-          :value="15" 
-          suffix="+" 
-          :label="$t('whyUs.stats.years.label')" 
-          data-reveal 
-        />
-        <StatCounter 
-          :value="200" 
-          suffix="+" 
-          :label="$t('whyUs.stats.clients.label')" 
-          data-reveal 
-        />
-        <StatCounter 
-          :value="4" 
-          :label="$t('whyUs.stats.experts.label')" 
-          data-reveal 
-        />
-        <StatCounter 
-          :value="2" 
-          :label="$t('whyUs.stats.cantons.label')" 
-          data-reveal 
-        />
+      <!-- Stats Grid — asymmetric: featured stat + 3 secondary -->
+      <div class="flex flex-col gap-10" data-reveal>
+        <!-- Featured: Years of experience -->
+        <div class="pb-8 border-b border-white/15">
+          <StatCounter
+            :value="15"
+            suffix="+"
+            :label="$t('whyUs.stats.years.label')"
+          />
+        </div>
+        <!-- Secondary: 3 stats in a row -->
+        <div class="grid grid-cols-3 gap-6">
+          <StatCounter
+            :value="200"
+            suffix="+"
+            :label="$t('whyUs.stats.clients.label')"
+          />
+          <StatCounter
+            :value="4"
+            :label="$t('whyUs.stats.experts.label')"
+          />
+          <StatCounter
+            :value="2"
+            :label="$t('whyUs.stats.cantons.label')"
+          />
+        </div>
       </div>
 
     </div>

@@ -3,6 +3,7 @@
     <div class="max-w-7xl mx-auto px-6">
       <!-- Section Header -->
       <div class="flex flex-col items-center text-center max-w-3xl mx-auto mb-20" data-reveal>
+        <span class="font-mono text-xs text-text-muted tracking-[0.3em] uppercase mb-3 select-none" aria-hidden="true">06 ——</span>
         <SectionLabel>{{ $t('services.label') }}</SectionLabel>
         <h2 class="text-[clamp(2.5rem,5vw,3.5rem)] text-primary font-heading font-bold mt-4 leading-tight">
           {{ $t('services.title') }}
@@ -60,7 +61,7 @@ import {
 
 const sectionRef = ref(null)
 
-useScrollReveal(sectionRef, { stagger: 0.15, y: 40 })
+useScrollReveal(sectionRef, { stagger: 0.12, y: 40, start: 'top 90%' })
 
 const services = [
   { key: 'accounting', icon: PhCalculator },

@@ -12,9 +12,17 @@
       <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/60 to-transparent"></div>
     </div>
 
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-3 select-none" aria-hidden="true">
+      <span class="font-mono text-[10px] tracking-[0.3em] uppercase text-white/50">Scroll</span>
+      <div class="w-[1px] h-10 bg-white/20 relative overflow-hidden">
+        <div class="scroll-indicator-dot absolute top-0 left-0 w-full h-1/2 bg-white/80"></div>
+      </div>
+    </div>
+
     <!-- Content -->
     <div class="relative z-10 w-full max-w-7xl mx-auto px-6">
-      <div class="max-w-4xl pt-safe-top">
+      <div class="max-w-4xl pt-safe-top pr-16 md:pr-0">
         <!-- Label -->
         <div class="hero-reveal flex items-center gap-4 mb-6">
           <div class="h-[1px] w-12 bg-accent"></div>
@@ -67,7 +75,7 @@ onMounted(() => {
   if (!heroRef.value) return
 
   // Initial load stagger animation for Hero
-  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
+  const tl = gsap.timeline({ defaults: { ease: 'power4.out' } })
   
   tl.fromTo(
     '.hero-reveal',
@@ -80,3 +88,14 @@ onUnmounted(() => {
   gsap.killTweensOf('.hero-reveal')
 })
 </script>
+
+<style scoped>
+.scroll-indicator-dot {
+  animation: scroll-down 2s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+}
+
+@keyframes scroll-down {
+  0%   { top: -50%; opacity: 1; }
+  100% { top: 110%; opacity: 0; }
+}
+</style>

@@ -4,10 +4,11 @@ export default {
         about: "About Us",
         whyUs: "Why Us",
         contact: "Contact",
-        cta: "Request a Quote"
+        cta: "Request a Quote",
+        skipToContent: "Skip to main content"
     },
     hero: {
-        label: "Fiduciary — Lausanne",
+        label: "Fiduciary — Lausanne · EST. 2009",
         headlinePart1: "Your trusted",
         headlinePart2: "Swiss accountant.",
         subtitle: "Rochat & Associés supports SMEs, freelancers, and individuals with accounting and taxation since 2009.",
@@ -49,8 +50,35 @@ export default {
         label: "About Us",
         manifestoStandard: "Most focus on: past numbers.",
         manifestoOurs: "We focus on: your future growth.",
-        desc1: "Founded in 2009, Fiduciaire Rochat & Associés is an EXPERTsUISSE member and ASR approved.",
-        desc2: "Our commitment? Flawless availability, Swiss rigor, and proactive advice."
+        desc1: "Founded in 2009, Fiduciaire Rochat & Associés is an OREF member and ASR approved auditor.",
+        desc2: "Our commitment? Flawless availability, Swiss rigor, and proactive advice.",
+        software: "Accounting software:",
+        decorationQuote: "Our rigour, at the service of your peace of mind.",
+        decorationAuthor: "Claire Rochat, Managing Partner"
+    },
+    process: {
+        label: "Our Method",
+        card1: {
+            step: "01",
+            title: "Diagnostic",
+            desc: "We conduct an in-depth analysis of your fiscal and accounting situation to uncover hidden opportunities and anticipate risks."
+        },
+        card2: {
+            step: "02",
+            title: "Structuring",
+            desc: "We establish the optimal legal structures and accounting tools for your business, in full compliance with Swiss law."
+        },
+        card3: {
+            step: "03",
+            title: "Ongoing Support",
+            desc: "Regular reports, filings on time, and proactive advice throughout the year. You keep clear visibility — we manage the complexity."
+        }
+    },
+    philosophy: {
+        label: "Our Philosophy",
+        headline1: "We don't manage numbers.",
+        headline2: "We build your financial peace of mind.",
+        body: "Since 2009, our approach has been simple: transforming Swiss regulatory complexity into clarity for our clients. Every file is unique. Every piece of advice, tailored."
     },
     whyUs: {
         label: "Why Rochat",

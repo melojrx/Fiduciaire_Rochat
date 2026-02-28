@@ -4,10 +4,11 @@ export default {
         about: "À propos",
         whyUs: "Pourquoi nous",
         contact: "Contact",
-        cta: "Demander un devis"
+        cta: "Demander un devis",
+        skipToContent: "Aller au contenu principal"
     },
     hero: {
-        label: "Fiduciaire — Lausanne",
+        label: "Fiduciaire — Lausanne · EST. 2009",
         headlinePart1: "Votre expert comptable",
         headlinePart2: "de confiance en Suisse.",
         subtitle: "Rochat & Associés accompagne les PME, indépendants et particuliers dans leur comptabilité et fiscalité depuis 2009.",
@@ -49,8 +50,35 @@ export default {
         label: "À Propos",
         manifestoStandard: "La plupart se concentrent sur : les chiffres du passé.",
         manifestoOurs: "Nous nous concentrons sur : votre croissance future.",
-        desc1: "Fondée en 2009, Fiduciaire Rochat & Associés est membre d'EXPERTsUISSE et agréée par l'ASR.",
-        desc2: "Notre engagement ? Une disponibilité totale, une rigueur suisse et des conseils proactifs."
+        desc1: "Fondée en 2009, Fiduciaire Rochat & Associés est membre de l'OREF et agréée par l'ASR.",
+        desc2: "Notre engagement ? Une disponibilité totale, une rigueur suisse et des conseils proactifs.",
+        software: "Logiciels de comptabilité :",
+        decorationQuote: "Notre rigueur au service de votre sérénité.",
+        decorationAuthor: "Claire Rochat, Associée Gérante"
+    },
+    process: {
+        label: "Notre Méthode",
+        card1: {
+            step: "01",
+            title: "Diagnostic",
+            desc: "Nous analysons votre situation fiscale et comptable en profondeur pour identifier les opportunités cachées et anticiper les risques."
+        },
+        card2: {
+            step: "02",
+            title: "Structuration",
+            desc: "Nous mettons en place les structures juridiques et les outils comptables optimaux pour votre activité, dans le respect du droit suisse."
+        },
+        card3: {
+            step: "03",
+            title: "Suivi Continu",
+            desc: "Rapports réguliers, déclarations dans les délais légaux, et conseils proactifs tout au long de l'année. Vous avez la vision claire, nous gérons la complexité."
+        }
+    },
+    philosophy: {
+        label: "Notre philosophie",
+        headline1: "Nous ne gérons pas des chiffres.",
+        headline2: "Nous construisons votre sérénité financière.",
+        body: "Depuis 2009, notre approche est simple : transformer la complexité réglementaire suisse en clarté pour nos clients. Chaque dossier est unique. Chaque conseil, sur mesure."
     },
     whyUs: {
         label: "Pourquoi Rochat",

@@ -51,7 +51,7 @@
       </div>
 
       <!-- Right: Contact Form -->
-      <div class="bg-white p-8 lg:p-12 rounded-[2.5rem] shadow-xl border border-border relative" data-reveal>
+      <div class="bg-white/95 backdrop-blur-sm p-8 lg:p-12 rounded-[2.5rem] shadow-xl border border-border relative" data-reveal>
         <form @submit.prevent="onSubmit" class="flex flex-col gap-6 relative z-10">
           
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -165,6 +165,14 @@ const schema = toTypedSchema(
 
 const { handleSubmit, errors, isSubmitting, resetForm } = useForm({
   validationSchema: schema,
+  initialValues: {
+    firstName: '',
+    lastName: '',
+    email: '',
+    phone: '',
+    service: '',
+    message: ''
+  }
 })
 
 const { value: firstName } = useField<string>('firstName')

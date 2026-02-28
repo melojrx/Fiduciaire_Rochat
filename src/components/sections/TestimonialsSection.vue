@@ -23,9 +23,12 @@
           </div>
           
           <!-- Quote -->
-          <p class="text-text-primary text-base leading-relaxed mb-8 italic">
-            "{{ (t.quote as Record<string, string>)[currentLocale] }}"
-          </p>
+          <div class="relative mb-8">
+            <span class="absolute -top-3 -left-1 font-heading text-8xl text-accent/15 leading-none select-none" aria-hidden="true">"</span>
+            <p class="text-text-primary text-base leading-relaxed italic pt-6">
+              "{{ (t.quote as Record<string, string>)[currentLocale] }}"
+            </p>
+          </div>
 
           <!-- Author -->
           <div class="mt-auto flex items-center gap-4 border-t border-border pt-6">

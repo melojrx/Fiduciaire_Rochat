@@ -1,6 +1,6 @@
 <template>
   <button
-    class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-white/50 backdrop-blur-sm transition-colors hover:bg-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+    class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-white/90 shadow-sm backdrop-blur-md transition-colors hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
     @click="toggleLocale"
     :aria-label="currentLocale === 'fr' ? 'Switch to English' : 'Passer en Français'"
     title="Switch Language"
